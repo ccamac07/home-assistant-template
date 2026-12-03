@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bin/ha-api ping)",
+      "Bash(bin/ha-api config)",
+      "Bash(bin/ha-api states)",
+      "Bash(bin/ha-api state *)",
+      "Bash(bin/ha-api history *)",
+      "Bash(bin/ha-api logbook *)",
+      "Bash(bin/ha-api check-config)",
+      "Bash(bin/ha-dashboard list)",
+      "Bash(bin/ha-dashboard get *)",
+      "Bash(bin/snapshot-ha-config --check *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)"
+    ],
+    "ask": [
+      "Bash(bin/ha-dashboard save *)"
+    ],
+    "deny": [
+      "Read(./.ha.env)",
+      "Read(**/secrets.yaml)",
+      "Read(**/.storage/**)"
+    ]
+  }
+}

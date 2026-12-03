@@ -1,0 +1,11 @@
+.ha.env
+.DS_Store
+.claude/settings.local.json
+
+# Never snapshot Home Assistant credentials or generated runtime data.
+ha-config/secrets.yaml
+ha-config/.storage/
+ha-config/*.db*
+ha-config/home-assistant.log*
+ha-config/backups/
+ha-config/tts/

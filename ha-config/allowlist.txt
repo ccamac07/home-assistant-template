@@ -1,0 +1,7 @@
+# YAML files mirrored from the live config, one relative path a line.
+# Adding a line is a decision: check the file holds no secrets first.
+configuration.yaml
+# Add the other files your installation has, for example:
+# automations.yaml
+# scripts.yaml
+# scenes.yaml
