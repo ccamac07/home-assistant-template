@@ -15,9 +15,11 @@ The live path is in `AGENTS.md`. Stop at the first failure and report it.
 4. Make the smallest coherent edit to the live file, preserving the rest. Give
    automations stable ids. Handle `unknown` and `unavailable`.
 5. `bin/ha-api check-config`, unpiped. Non-zero exit: fix or revert. Do not go on.
-6. Reload the narrowest component that applies it, or restart if required. The API
-   helper cannot do this by design: use the method recorded in `PROJECT_STATE.md`,
-   or ask the user to. Ask first if a restart would interrupt anything.
+6. Activate it. The helpers cannot reload or restart, by design: follow the
+   "Reload and restart" line in `PROJECT_STATE.md`. If it is missing, ask the user
+   to do it: Settings > System > power icon > Quick reload, or Restart Home
+   Assistant when a reload does not apply the change. Say which one, warn what a
+   restart interrupts, and wait for them to confirm before verifying.
 7. Verify the real behavior: states, a trace or logbook entry, and the physical
    device where it matters. Say what you could not verify.
 8. Add a new file to `ha-config/allowlist.txt` if you made one, then

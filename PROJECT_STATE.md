@@ -10,6 +10,7 @@ Mark each claim as verified, historical or intended.
 - Home Assistant: TEMPLATE_VERSION and install type, at TEMPLATE_URL (no credentials)
 - Live configuration: `TEMPLATE_LIVE_CONFIG_DIR`
 - Validation: `bin/ha-api check-config`
+- Reload and restart: TEMPLATE who does it and how (the helpers cannot)
 - Backups: TEMPLATE where they go and who holds the key
 
 ## Current operating intentions
