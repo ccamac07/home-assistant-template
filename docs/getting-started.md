@@ -61,11 +61,11 @@ git --version && jq --version && node --version && claude --version
 ## 3. Make your own copy
 
 Download the template (on GitHub: **Code > Download ZIP**) and unzip it. These
-commands assume the folder is in Downloads and is named `home-assistant-template`;
-change that part if yours differs, for example with `-main` on the end.
+commands assume the folder is in Downloads and is named
+`home-assistant-template-main`; change that part if yours differs.
 
 ```sh
-cp -R ~/Downloads/home-assistant-template ~/Documents/my-home
+cp -R ~/Downloads/home-assistant-template-main ~/Documents/my-home
 ```
 
 ```sh
